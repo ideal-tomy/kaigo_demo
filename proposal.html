@@ -38,8 +38,7 @@ h2.serif{font-size:clamp(26px,4vw,40px);font-weight:800;line-height:1.4;letter-s
 header.nav{position:sticky;top:0;z-index:50;background:rgba(246,244,238,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav-in{max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between}
 .brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:.04em;font-size:18px}
-.brand .dot{width:11px;height:11px;border-radius:50%;background:var(--primary);position:relative}
-.brand .dot::after{content:"";position:absolute;inset:-5px;border:1.5px solid var(--accent);border-radius:50%}
+.brand-mark{height:40px;width:auto;display:block;flex:none}
 .brand small{font-family:'Roboto Mono',monospace;font-size:10px;color:var(--ink-faint);letter-spacing:.18em;font-weight:500}
 .nav-cta{font-size:13px;font-weight:700;color:#fff;background:var(--primary);padding:9px 18px;border-radius:999px;text-decoration:none;transition:.2s}
 .nav-cta:hover{background:var(--primary-d)}
@@ -281,7 +280,7 @@ footer{background:var(--primary-d);color:#9FBDB4;padding:34px 0;font-size:12.5px
 
 <header class="nav">
   <div class="nav-in">
-    <div class="brand"><span class="dot"></span>AXEON<small>株式会社アクシオン</small></div>
+    <div class="brand"><img src="images/logo.png" alt="AXEON" class="brand-mark" width="60" height="40"><small>株式会社アクシオン</small></div>
     <a href="#cta" class="nav-cta">PoCのご相談</a>
   </div>
 </header>
@@ -585,7 +584,7 @@ footer{background:var(--primary-d);color:#9FBDB4;padding:34px 0;font-size:12.5px
 
 <footer>
   <div class="wrap foot-in">
-    <div class="brand"><span class="dot"></span>AXEON<small>株式会社アクシオン</small></div>
+    <div class="brand"><img src="images/logo.png" alt="AXEON" class="brand-mark" width="60" height="40"><small>株式会社アクシオン</small></div>
     <div>AI実装・DXコンサルティング・Web開発　｜　障害福祉・訪問看護・訪問診療 業務DX 提案（サンプル）</div>
   </div>
 </footer>
